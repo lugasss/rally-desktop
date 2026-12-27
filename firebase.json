@@ -1,0 +1,19 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "hosting": {
+    "site": "rally-76a05",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "release/**",
+      "downloads/**/*.exe",
+      "electron/**",
+      "package.json",
+      "package-lock.json"
+    ]
+  }
+}
